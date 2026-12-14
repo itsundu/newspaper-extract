@@ -63,3 +63,6 @@ MTClassifiedsNov142026-1.pdf
 MTClassifiedsNov142026-2.pdf
 MTClassifiedsDec52026-1.pdf
 MTClassifiedsDec52026-2.pdf
+MTClassifiedsDec122026-1.pdf
+MTClassifiedsDec122026-2.pdf
+MTClassifiedsDec122026-3.pdf
